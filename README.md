@@ -27,7 +27,3 @@ The implementation retains 34 Decimal digits internally. Decimal fractional powe
 ## Architecture
 
 `src/engine.py` is a pure valuation core; `src/main.py` handles JSON input/output; `src/benchmark.py` measures warm single-process latency; `tests/` checks analytic cases and invariants. Complexity is O(N) time and O(N) space per bond for N cashflows. Repeated pricing of the same security could cache immutable schedules and coupon amounts, keyed by term-sheet fields, then parallelize independent records across processes. At 10x scale the dominant cost is repeated Decimal fractional exponentiation and schedule construction; cache schedules and vectorize numerical kernels with carefully tested parity thresholds.
-
-## Submission
-
-See `SUBMISSION.md`. Send your coordinator your name, verified roll number, selected Problem 1 title, repository URL, and the exact frozen commit SHA before the specified cutoff. A commit cannot literally contain its own SHA, so the final SHA should be supplied in the coordinator message or release metadata after the repository is frozen.
