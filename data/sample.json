@@ -1,0 +1,4 @@
+[
+  {"id":"par-annual", "issue":"2025-01-01", "maturity":"2028-01-01", "settlement":"2026-01-01", "coupon_rate":"0.05", "frequency":1, "ytm":"0.05", "day_count":"ACT/365F"},
+  {"id":"semiannual", "issue":"2025-06-30", "maturity":"2030-06-30", "settlement":"2026-03-15", "coupon_rate":"0.06", "frequency":2, "ytm":"0.055", "day_count":"30/360-US", "demand":{"elasticity":"1.5", "reference_quantity":"1000", "price_change":"0.02"}}
+]
