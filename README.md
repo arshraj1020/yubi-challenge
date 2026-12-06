@@ -30,4 +30,4 @@ The implementation retains 34 Decimal digits internally. Decimal fractional powe
 
 ## Submission
 
-See `SUBMISSION.md`. Add the actual public GitHub URL, then send your coordinator your name, roll number, selected Problem 1 title, repository URL, and the exact frozen commit SHA before the specified cutoff. A commit cannot literally contain its own SHA, so the final SHA should be supplied in the coordinator message or release metadata after the repository is frozen.
+See `SUBMISSION.md`. Send your coordinator your name, verified roll number, selected Problem 1 title, repository URL, and the exact frozen commit SHA before the specified cutoff. A commit cannot literally contain its own SHA, so the final SHA should be supplied in the coordinator message or release metadata after the repository is frozen.

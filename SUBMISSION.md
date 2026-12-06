@@ -2,7 +2,7 @@
 
 Candidate Name: Arsh Raj  
 Institution & Roll Identifier: VIT Bhopal University | 23BAI10379 (verify against your official roll number)  
-GitHub Repository Link: [Add repository URL after publishing]  
+GitHub Repository Link: https://github.com/arshraj1020/yubi-challenge  
 Target Commit Hash: [Provide the frozen SHA in the coordinator submission; a commit cannot contain its own hash]
 
 ## 1. Problem Definition
